@@ -23,7 +23,8 @@ Many dates on the replays are one day ahead due to a coding error within SSF2.
 
 
 ### Note to Self
-Use the script provided (`commitNewReplays.sh`) when making commits to this repo.
+The main clone lives at `%USERPROFILE%\SSF2Replays` because SSF2 saves replays there by default. Any other copy (e.g. under `GitHubRepos`) is secondary.
+<br /> Use the script provided (`commitNewReplays.sh`) when making commits to this repo.
 <br /> This ensures the replay count line below gets updated!
 
 
