@@ -8,8 +8,9 @@
 
 ## Two local clones
 
-- `C:\Users\David\SSF2Replays` - e15 working clone; run scripts from here
-- `C:\Users\David\GitHubRepos\SSF2Replays` - workspace-adjacent; edit and commit here, then push, then `git pull` on the other clone
+- `%USERPROFILE%\SSF2Replays` - the MAIN clone: SSF2 saves replays here by default, so it is where new replays land and where scripts run. This is the one GitHub Desktop has open.
+- `%USERPROFILE%\GitHubRepos\SSF2Replays` - the clone Claude edits and commits in; the owner pushes it, then `git pull` on the main clone
+- Never force push. On 2026-10-02 the main clone showed 363 ahead / 359 behind with identical files (origin history had been rewritten); fixed with `git reset origin/main` there. If a clone shows that again, compare `git diff HEAD origin/main` first: an empty diff means reset, never force push.
 
 ## OSTYPE on Windows
 
