@@ -14,7 +14,6 @@
 
 ## OSTYPE on Windows
 
-Old Git for Windows (Cygwin runtime): `$OSTYPE=cygwin`
-Modern Git for Windows (MSYS2 runtime): `$OSTYPE=msys`
+Old Git for Windows (Cygwin runtime): `$OSTYPE=cygwin` Modern Git for Windows (MSYS2 runtime): `$OSTYPE=msys`
 
 `commitToGit.sh` handles both. If a new Windows machine is added, check `echo $OSTYPE` and update the elif condition if needed.
