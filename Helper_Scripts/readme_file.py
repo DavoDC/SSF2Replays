@@ -18,7 +18,7 @@ class ReadmeFile:
         replay_line_updated = False
 
         # Open README file in read mode and read in lines
-        with open(readme_file_path, "r", newline='') as readme_file:
+        with open(readme_file_path, "r", newline='', encoding="utf-8") as readme_file:
             lines = readme_file.readlines()
 
         # For each README line
@@ -33,14 +33,23 @@ class ReadmeFile:
                 # Process line
                 processed_line = process_replay_line(curLine)
 
+                # Keep the original line's terminator (CRLF, LF or none)
+                if curLine.endswith("\r\n"):
+                    terminator = "\r\n"
+                elif curLine.endswith("\n"):
+                    terminator = "\n"
+                else:
+                    terminator = ""
+                candidate_line = processed_line.rstrip("\r\n") + terminator
+
                 # If didn't exit, and line was definitely changed
-                if processed_line != curLine:
+                if candidate_line != curLine:
 
                     # Set updated as true
                     replay_line_updated = True
 
                     # Replace current line
-                    curLine = processed_line
+                    curLine = candidate_line
 
             # Append line to content
             new_content.append(curLine)
@@ -53,7 +62,7 @@ class ReadmeFile:
         if replay_line_updated:
 
             # Open README file in write mode and write the new content to it
-            with open(readme_file_path, "w", newline='') as readme_file:
+            with open(readme_file_path, "w", newline='', encoding="utf-8") as readme_file:
                 readme_file.writelines(new_content)
 
             # Notify about success and exit with a success code
