@@ -24,14 +24,12 @@ Many dates on the replays are one day ahead due to a coding error within SSF2.
 
 ### Note to Self
 The main clone lives at `%USERPROFILE%\SSF2Replays` because SSF2 saves replays there by default. Any other copy (e.g. under `GitHubRepos`) is secondary.
-<br /> Use the script provided (`commitNewReplays.sh`) when making commits to this repo.
-<br /> This ensures the replay count line below gets updated!
+<br /> Use the script provided (`commitNewReplays.sh`) when making commits to this repo. <br /> This ensures the replay count line below gets updated!
 
 
 ### Replay Count = 5590 (as of 15/06/26)
 
-These lines *safeguard* against file content corruption during programmatic updates,
-<br /> preserving the content above and the file's line ending, similar to DNA telomeres.
+These lines *safeguard* against file content corruption during programmatic updates, <br /> preserving the content above and the file's line ending, similar to DNA telomeres.
 
 ### Repository History
 
